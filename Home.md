@@ -1,8 +1,12 @@
 # Manifesto plugin
 
-[![Release](https://img.shields.io/badge/version-0.4.0-blue.svg)](https://plugins.gradle.org/plugin/com.github.dispader.manifesto) [![Build Status](https://travis-ci.org/Dispader/manifesto.svg?branch=master)](https://travis-ci.org/Dispader/manifesto) [![Dependency Status](https://www.versioneye.com/user/projects/576d52ad7bc681003c4900aa/badge.svg?style=flat-square)](https://www.versioneye.com/user/projects/576d52ad7bc681003c4900aa)
+[![Release](https://img.shields.io/badge/version-0.4.0-blue.svg)](https://plugins.gradle.org/plugin/com.github.dispader.manifesto) [![Build Status](https://travis-ci.org/Dispader/manifesto.svg?branch=master)](https://travis-ci.org/Dispader/manifesto)
 
 A plugin for the Gradle build system that sets manifest data for JAr and WAr artifacts inferred from a project's Git status.
+
+## News
+
+I added the `hacktoberfest` Topic to our GitHub Repository.  Consider this a challenge for someone go forth and upgrade one of the builders to the newest version of Gradle.  😉 
 
 ## Usage
 
